@@ -1,0 +1,23 @@
+{
+  "name": "clinica-odontologica-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing page da clínica odontológica da Dra. Marlene com agendamento de horários",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
